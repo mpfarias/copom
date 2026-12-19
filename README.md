@@ -1,147 +1,113 @@
-# HEFESTO — Sistema Integrado de Atendimento e Gestão de Ocorrências Emergenciais
 
-## Sobre o projeto
+# HEFESTO — Original Prototype
 
-O HEFESTO é uma plataforma tecnológica desenvolvida para modernizar, integrar e otimizar os processos de atendimento de chamadas de emergência e gestão de ocorrências no âmbito da segurança pública do Distrito Federal, Brasil.
+### Emergency Call-Taking and Incident Management
 
-O projeto teve seu desenvolvimento iniciado em março de 2024, a partir da identificação de necessidades operacionais relacionadas ao atendimento emergencial, à padronização dos registros de ocorrências e à integração entre sistemas de informação e infraestrutura de telefonia.
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Domain](https://img.shields.io/badge/Domain-Public%20Safety-1e3a5f)
+![Project](https://img.shields.io/badge/Project-Original%20Prototype-blue)
+![Started](https://img.shields.io/badge/Started-March%202024-green)
 
-A solução foi concebida por profissionais da Polícia Militar do Distrito Federal (PMDF), com experiência direta nas atividades de segurança pública, e desenvolvida em colaboração com a equipe técnica da Secretaria de Estado de Segurança Pública do Distrito Federal (SSP-DF).
+## Overview
 
-## Objetivos
+This repository contains the original prototype that laid the foundation for HEFESTO, an emergency call-taking and incident management system developed for public safety operations in Brasília, Brazil.
 
-- Modernizar os processos de atendimento de chamadas de emergência.
-- Reduzir o tempo necessário para o registro de ocorrências.
-- Padronizar a coleta e o tratamento de informações operacionais.
-- Integrar sistemas de telefonia e gestão de ocorrências.
-- Automatizar procedimentos repetitivos.
-- Reduzir inconsistências no preenchimento de registros.
-- Aprimorar a eficiência operacional dos centros de atendimento emergencial.
-- Melhorar a qualidade das informações destinadas ao despacho de recursos operacionais.
+The prototype was independently conceived and developed by Marcelo Pires de Farias in 2024, combining firsthand operational experience in public safety with practical software development.
 
-## Principais funcionalidades
+The initiative subsequently evolved into HEFESTO, a collaboratively developed institutional solution incorporating artificial intelligence, telecommunications integration, and workflow automation.
 
-- Gerenciamento de chamadas de emergência.
-- Integração com infraestrutura de telefonia IP.
-- Formulários dinâmicos conforme a natureza da ocorrência.
-- Registro estruturado de informações operacionais.
-- Automatização de fluxos de atendimento.
-- Integração com sistemas de atendimento e despacho de ocorrências (CAD).
-- Gerenciamento de informações geográficas.
-- Controle de acesso e autenticação de usuários.
-- Rastreabilidade das atividades operacionais.
+## The Problem
 
-## Tecnologias
+Emergency communication centers operate in demanding environments where information accuracy, operational efficiency, and standardized incident records are essential.
 
-### Desenvolvimento de software
+The original prototype was conceived to address challenges related to:
 
-- JavaScript
-- Node.js
-- Express.js
+- Structured incident information collection
+- Standardization of emergency records
+- Operational workflow efficiency
+- Repetitive manual processes
+- Information quality and consistency
 
-### Banco de dados
+## Project Objectives
 
-- PostgreSQL
-- MongoDB
+- Translate real-world operational requirements into software solutions.
+- Improve emergency call-taking workflows.
+- Support structured information collection.
+- Reduce repetitive administrative tasks.
+- Establish a foundation for future system integrations.
 
-### Telefonia e integrações
+## Engineering Focus
 
-- Asterisk
-- Telefonia VoIP
-- APIs REST
-- SINESP CAD
+- JavaScript development
+- Web application development
+- Requirements analysis
+- Business process modeling
+- Workflow automation
+- Public safety software
+- Operational systems design
 
-### Segurança da informação
+## Project Evolution
 
-- Autenticação e autorização de usuários
-- Controle de acesso
-- Comunicação segura
-- Proteção de dados institucionais
-
-## Arquitetura
-
-O HEFESTO foi concebido como uma solução integrada, envolvendo diferentes componentes tecnológicos:
-
-- Interface de atendimento operacional.
-- Camada de processamento e regras de negócio.
-- Infraestrutura de telefonia.
-- Serviços de integração.
-- Persistência e gerenciamento de dados.
-- Mecanismos de segurança e controle de acesso.
-
-A arquitetura busca promover a interoperabilidade entre os componentes tecnológicos e os sistemas institucionais utilizados nas atividades de segurança pública.
-
-## Aplicação institucional
-
-O HEFESTO foi desenvolvido para aplicação em ambientes reais de atendimento emergencial, considerando as necessidades operacionais da Polícia Militar do Distrito Federal e do Corpo de Bombeiros Militar do Distrito Federal.
-
-O projeto representa uma iniciativa de transformação digital aplicada à segurança pública, combinando conhecimentos de engenharia de software, integração de sistemas, telecomunicações e procedimentos operacionais de atendimento de emergências.
-
-## Áreas de conhecimento envolvidas
-
-- Engenharia de software
-- Desenvolvimento de aplicações web
-- Modelagem de processos
-- Arquitetura de sistemas
-- Integração de sistemas
-- Telecomunicações
-- Bancos de dados
-- Automação de processos
-- Segurança da informação
-- Tecnologias aplicadas à segurança pública
-- Sistemas de atendimento e despacho de emergências (CAD)
-
-## Histórico do projeto
-
-| Período | Marco |
+| Period | Milestone |
 |---|---|
-| Março de 2024 | Início da concepção e do desenvolvimento |
-| 25 de abril de 2024 | Primeiros commits registrados neste repositório |
-| 2024–2025 | Desenvolvimento e evolução da solução |
-| 2025 | Registro do programa de computador perante o INPI |
+| March 2024 | Initial conception and development |
+| April 2024 | Early development history recorded in this repository |
+| 2024–2025 | Evolution into the collaborative HEFESTO system |
+| November 2025 | HEFESTO software registration issued by INPI |
 
-## Autores
+## From Prototype to Applied AI
 
-### Marcelo Pires de Farias
+The original prototype did not incorporate artificial intelligence.
 
-- Bacharel em Sistemas de Informação.
-- Segundo-Sargento da Polícia Militar do Distrito Federal.
-- Coidealizador, coautor e desenvolvedor do sistema HEFESTO.
-- Atuação no desenvolvimento de soluções tecnológicas aplicadas à segurança pública.
+AI capabilities were introduced during the subsequent collaborative development of HEFESTO, which evolved to include:
 
-GitHub: [mpfarias](https://github.com/mpfarias)
+- Large Language Model integration
+- Speech recognition and transcription
+- AI-assisted information processing
+- Automated incident narrative generation
+- Human-in-the-loop workflows
+- Telecommunications integration
 
-LinkedIn: [Marcelo Pires de Farias](https://www.linkedin.com/in/marcelo-farias-660714218/)
+These capabilities belong to the evolved HEFESTO system and are not represented as features of the original prototype in this repository.
 
-### Rafael Gadelha de Menezes
+## Authorship
 
-- Coidealizador, coautor e desenvolvedor do sistema HEFESTO.
+### Original Prototype
 
-## Colaboração institucional
+**Marcelo Pires de Farias**
 
-O desenvolvimento do HEFESTO contou com a colaboração de profissionais e equipes técnicas das seguintes instituições:
+Independent creator and developer.
 
-- Polícia Militar do Distrito Federal — PMDF.
-- Secretaria de Estado de Segurança Pública do Distrito Federal — SSP-DF.
-- Subsecretaria de Modernização Tecnológica — SMT.
+### Evolved HEFESTO System
 
-## Propriedade intelectual
+- Marcelo Pires de Farias
+- Rafael Gadelha de Menezes
 
-O programa de computador HEFESTO encontra-se registrado perante o Instituto Nacional da Propriedade Industrial (INPI), tendo como autores Marcelo Pires de Farias e Rafael Gadelha de Menezes.
+Co-creators, co-authors, and developers.
 
-O registro de autoria não implica autorização para reprodução, distribuição, comercialização ou utilização do código-fonte por terceiros.
+## Intellectual Property
 
-## Confidencialidade e segurança
+The evolved HEFESTO software is registered with the Brazilian National Institute of Industrial Property (INPI).
 
-Em razão da natureza institucional do projeto e de sua aplicação na segurança pública, informações relacionadas à infraestrutura operacional, credenciais, dados pessoais, configurações de produção e mecanismos internos de segurança devem permanecer protegidas.
+- **Registration:** BR512025005892-6
+- **Official title:** Sistema de Gestão de Ocorrências de Emergência - Hefesto
+- **Certificate issued:** November 25, 2025
+- **Registered authors:** Marcelo Pires de Farias and Rafael Gadelha de Menezes
 
-Este documento apresenta exclusivamente uma descrição geral do projeto, de sua finalidade e de seus componentes tecnológicos.
+[Official INPI Registration](https://servicos.busca.inpi.gov.br/programas-de-computador/512025005892)
 
-## Status do projeto
+## Repository Scope
 
-Sistema desenvolvido para aplicação institucional em atividades de atendimento e gestão de ocorrências emergenciais.
+This repository preserves the original prototype and its historical development.
 
----
+It does not represent the current institutional version of HEFESTO, its production infrastructure, or its complete operational capabilities.
 
-**HEFESTO — Tecnologia aplicada à segurança pública e à modernização do atendimento emergencial.**
- 
+## About the Developer
+
+Marcelo Farias is a software developer focused on applied artificial intelligence, workflow automation, systems integration, and public safety technology.
+
+He holds a Bachelor's degree in Information Systems and combines software development experience with an extensive professional background in public safety operations.
+
+- [LinkedIn](https://www.linkedin.com/in/mpfarias/)
+- [GitHub](https://github.com/mpfarias)
+- [Professional Website](https://www.marcelofarias.dev.br)
